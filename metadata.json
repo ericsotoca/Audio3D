@@ -1,0 +1,6 @@
+{
+  "name": "Audio Spatialisé 3D",
+  "description": "Générateur de son 3D interactif (gauche, droite, haut, bas) contrôlable par clavier ou boutons fléchés.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
